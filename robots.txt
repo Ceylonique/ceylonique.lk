@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tmp-ads/
+
+Sitemap: https://www.ceylonique.lk/sitemap.xml

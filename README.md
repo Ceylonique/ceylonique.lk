@@ -9,3 +9,5 @@ Everything lives in `index.html`. Store settings are at the top of the `<script>
 - `TRIO`: the three-jar bundle
 
 Hosted on GitHub Pages.
+
+SEO: if you change prices or products, also update the JSON-LD block in the `<head>`, the `<noscript>` product list in `#productGrid`, and `llms.txt`, so Google and AI search show the same prices. `robots.txt`, `sitemap.xml`, `favicon.*` and `assets/og-image.jpg` (the link preview picture) live in the root and `assets/`.
